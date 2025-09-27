@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\task 1 code.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\task 1 code.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\task 1 code.AssemblyInfo.cs
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\task 1 code.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\task 1 code\task 1 code\bin\Debug\net8.0\task 1 code.exe
+C:\Users\User\Desktop\task 1 code\task 1 code\bin\Debug\net8.0\task 1 code.deps.json
+C:\Users\User\Desktop\task 1 code\task 1 code\bin\Debug\net8.0\task 1 code.runtimeconfig.json
+C:\Users\User\Desktop\task 1 code\task 1 code\bin\Debug\net8.0\task 1 code.dll
+C:\Users\User\Desktop\task 1 code\task 1 code\bin\Debug\net8.0\task 1 code.pdb
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\task 1 code.dll
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\refint\task 1 code.dll
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\task 1 code.pdb
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\task 1 code.genruntimeconfig.cache
+C:\Users\User\Desktop\task 1 code\task 1 code\obj\Debug\net8.0\ref\task 1 code.dll
